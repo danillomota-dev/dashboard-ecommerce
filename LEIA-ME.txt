@@ -1,0 +1,17 @@
+DASHBOARD DÊ.OFFICE — COMO INICIAR
+
+1. Abra a pasta "Dashboard Dê Office" na Mesa.
+2. Dê dois cliques em "INICIAR.command".
+3. Aguarde: o navegador abrirá automaticamente no endereço local.
+4. Mantenha a janela do Terminal aberta enquanto usar o dashboard.
+
+Para desligar:
+- Pressione Control + C na janela do Terminal; ou
+- Feche a janela do Terminal.
+
+Na primeira abertura, o computador poderá levar alguns minutos para preparar os componentes do projeto.
+
+Se o macOS bloquear o arquivo:
+- Clique com o botão direito em "INICIAR.command";
+- Escolha "Abrir";
+- Confirme "Abrir" novamente.
